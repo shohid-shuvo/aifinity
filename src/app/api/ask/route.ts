@@ -437,10 +437,10 @@ export type AskResult = {
 type RouteType = "openrouter" | "gemini-direct";
 
 const PROVIDERS: Record<ProviderId, { name: string; via: RouteType }> = {
-  openai: { name: "ChatGPT (via OpenRouter)", via: "openrouter" },
-  deepseek: { name: "DeepSeek (via OpenRouter)", via: "openrouter" },
-  gemini: { name: "Gemini 2.5 Pro (Direct)", via: "gemini-direct" },
-  grok: { name: "Grok (via OpenRouter)", via: "openrouter" },
+  openai: { name: "ChatGPT", via: "openrouter" },
+  deepseek: { name: "DeepSeek ", via: "openrouter" },
+  gemini: { name: "Gemini 2.5 Pro", via: "gemini-direct" },
+  grok: { name: "Grok ", via: "openrouter" },
 };
 
 // ---------- POST Handler ----------
